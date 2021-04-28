@@ -1,4 +1,4 @@
-<img align="right" width="50%" src="https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/ny_organisasjon/sanity-json.png">
+<img align="right" width="50%" src="https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/ny_organisasjon/sanityjson.png">
 
 > NB! Denne guiden viser hvordan man setter opp og konfigurerer en egen instans av appen. For at den skal gjøres tilgjengelig på nett er man nødt til å hoste appen og CMS'en selv. Dette kan eksempelvis gjøres på [Netlify](https://netlify.app/).
 
@@ -10,6 +10,6 @@ Etter å ha opprettet prosjektet i Sanity, åpner du koden og navigerer til file
 
 Når overnevnte er gjort, er det bare å følge `README.md`-filene i [rotmappen](https://github.com/1-fredrikstad/sangbok/blob/main/README.md), [`frontend/`](https://github.com/1-fredrikstad/sangbok/blob/main/frontend/README.md) og [`CMS/`](https://github.com/1-fredrikstad/sangbok/blob/main/CMS/README.md).
 
-<img src="https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/ny_organisasjon/client.png">
+<img src="https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/ny_organisasjon/client-ts.png">
 
 
