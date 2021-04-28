@@ -7,7 +7,7 @@
 ## Innhold
 Her finner du diverse guider til hvordan å bruke applikasjonen, hvordan å sette den opp, osv. Disse ulike guidene finner du under 'pages' på høyre side. Eller i listen under:
 
-1. [[( Administrator ) Legge til og redigere innhold] | (-Administrator-)-Legge-til-og-redigere-innhold]]
+1. [[( Administrator ) Legge til og redigere innhold | (-Administrator-)-Legge-til-og-redigere-innhold]]
 2. [[( Organisasjon ) Oppsett av ny instans | (-Organisasjon-)-Oppsett-av-ny-instans)]]
 3. [[( Speider ) Brukermanual | (-Speider-)-Brukermanual]]
 4. [[( Utvikler ) Kjøring av applikasjonen | (-Utvikler-)-Kj%C3%B8ring-av-applikasjonen]]
