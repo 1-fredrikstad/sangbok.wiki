@@ -8,7 +8,7 @@ git clone git@github.com:1-fredrikstad/sangbok.git
 ```
 
 ## Steg 2
-Åpne to terminaler for å installere dependancies for frontend og cms. Deretter kjør disse kommandoene i hver sin terminal:
+Åpne to terminaler for å installere nødvendige pakker for `frontend/` og `CMS/`. Deretter kjør disse kommandoene i hver sin terminal:
 
 ```zsh
 cd frontend && yarn
