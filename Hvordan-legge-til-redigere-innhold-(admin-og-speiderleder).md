@@ -26,7 +26,7 @@ For å redigere en sang er det bare å trykke på sangen i den orginale listen.
 
 ## Legge til og redigere kategorier
 
-<img width="45%" align="right" src="https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/innhold/kategori.png">
+<img width="50%" align="right" src="https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/innhold/kategori.png">
 
 I sterk likhet med forrige seksjon, så trykker man seg først inn på 'kategori'. Her får man en oversikt over allerede eksisterende kategorier, hvor man kan trykke seg inn på én for å redigere den. For å legge til en ny en, trykker man på ikonet øverst til høyre, som vist på bildet.
 
