@@ -1,1 +1,6 @@
-Trykk her og der
+[[https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/bruk/add.png|width=500px]]  
+[[https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/bruk/add_to_home.png|width=500px]]
+[[https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/bruk/hjemskjerm.png|width=500px]]
+[[https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/bruk/landingsside.png|width=500px]]
+[[https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/bruk/sang.png|width=500px]]
+[[https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/bruk/settings.png|width=500px]]
