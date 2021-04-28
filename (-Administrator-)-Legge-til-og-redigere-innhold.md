@@ -1,8 +1,8 @@
 <img align="right" width="50%" src="https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/innhold/dashboard.png">
 
-> NB! Denne guiden viser hvordan man redigerer og legger til innhold, når man allerede har en kjørende instans av både frontend og backend gjennom Sanity. Hvis dette ikke er satt opp, sjekk guiden: https://github.com/1-fredrikstad/sangbok/wiki/Oppsett-av-ny-organisasjon
+> NB! Denne guiden viser hvordan man redigerer og legger til innhold, når man allerede har en kjørende instans av både frontend og backend gjennom Sanity. Hvis dette ikke er satt opp, sjekk guiden: [[Oppsett av ny organisasjon | (-Organisasjon-)-Oppsett-av-ny-instans]].
 
-For å redigere innholdet i applikasjonen besøker man [https://cms-sanbok.netlify.app/](https://cms-sanbok.netlify.app/). Her skal man logge inn som google-bruker. Kun personer med aktuelle rettigheter, slik som speiderledere eller administratorere, skal ha tilgang til her. Hvis dette er deg. Ta kontakt med din speiderleder for denne informasjonen.
+For å redigere innholdet i applikasjonen besøker man [https://cms-sangbok.netlify.app/](https://cms-sangbok.netlify.app/). Her skal man logge inn som google-bruker. Kun personer med aktuelle rettigheter, slik som speiderledere eller administratorer, skal ha tilgang til her. Hvis dette er deg. Ta kontakt med din speiderleder for denne informasjonen.
  
 
 Etter å ha logget inn blir man møtt med bildet sett til høyre. Inne på denne siden har man mulighet til å: legge til sanger, redigere sanger, legge til kategorier, redigere kategorier og mulighet til å endre rekkefølgen på sangene som blir vist på frontend. Denne guiden viser hvordan alt dette gjøres i praksis.
