@@ -1,6 +1,6 @@
 <img align="right" width="40%" src="https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/innhold/dashboard.png">
 
-> NB! Denne guiden viser hvordan man redigerer og legger til innhold, når man allerede har en kjørende instans av både frontend og backend gjennom sanity. Hvis dette ikke er satt opp, sjekk guiden: https://github.com/1-fredrikstad/sangbok/wiki/Oppsett-av-ny-organisasjon
+> NB! Denne guiden viser hvordan man redigerer og legger til innhold, når man allerede har en kjørende instans av både frontend og backend gjennom Sanity. Hvis dette ikke er satt opp, sjekk guiden: https://github.com/1-fredrikstad/sangbok/wiki/Oppsett-av-ny-organisasjon
 
 For å redigere innholdet i applikasjonen besøker man [https://cms-sanbok.netlify.app/](https://cms-sanbok.netlify.app/). Her skal man logge inn som google-bruker. Kun personer med aktuelle rettigheter, slik som speiderledere eller administratorere, skal ha tilgang til her. Hvis dette er deg. Ta kontakt med din speiderleder for denne informasjonen.
  
