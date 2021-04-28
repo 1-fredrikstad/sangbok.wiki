@@ -33,7 +33,7 @@ Hvis man har fullført installasjonen korrekt vil applikasjonen nå ligge på hj
 
 ## Bruk av applikasjonen
 
-Fra landingssiden ( siden med alle sangene ) kan man trykke seg inn på en enkelt sang. Her får man diverse informasjon om sangen, og mulighet til å spille den av på Spotify eller lokalt dersom det har blitt lagt til. I bildet under ser man en sang som har begge disse funksjonalitetene:
+Fra landingssiden ( siden med alle sangene ) kan man trykke seg inn på en enkelt sang. Her får man diverse informasjon om sangen, og mulighet til å spille den av på Spotify eller lokalt dersom det har blitt lagt til. I bildet under ser man en sang som har begge disse funksjonalitetene. For å gjøre det lettest mulig for en speider å følge sangregler, så er det enkelt å bytte mellom sangene ved å sweipe til høyre eller venstre. For bildet under kan man da kjapt komme seg til sang nr 56 eller 58.
 
 <p align="center">
 <img align="center" width="300px" src="https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/bruk/sang.png">
