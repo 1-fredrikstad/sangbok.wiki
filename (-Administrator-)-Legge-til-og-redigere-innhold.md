@@ -14,13 +14,13 @@ Etter å ha logget inn blir man møtt med bildet sett til høyre. Inne på denne
   
 
 
-For å legge til en sang, trykker man først på 'sang'. Her blir man møtt med en liste over alle sangene som ligger i Sanity sin database. Deretter trykker man på ikonet øverst til høyre, som vist på bildet, hvor man får muligheten til å legge til sangen. 
+For å legge til en sang, trykker man først på `sang`. Her blir man møtt med en liste over alle sangene som ligger i Sanity sin database. Deretter trykker man på ikonet øverst til høyre, som vist på bildet, hvor man får muligheten til å legge til sangen. 
 
-Her er det bare å fylle ut alle feltene som er relevante for sangen. Slik som tittel, versj og refreng. Formateringen som skrives inn for versjene og refrengene er akkurat sånn det blir fremvist i applikasjonen.
+Her er det bare å fylle ut alle feltene som er relevante for sangen. Slik som tittel, vers og refreng. Formateringen som skrives inn for versene og refrengene er akkurat sånn det blir fremvist i applikasjonen.
 
 > NB! Nederst på denne siden finner man et felt ved navn Slug. Denne brukes til konverteringen av sangnavn til URL'er. Dette feltet er påbudt og må være unikt. I utgangspunktet trykker man bare generer, også fikser Sanity slug-navnet for deg. Unntaket er hvis tittelen på sangen allerede eksisterer. Da må du selv legge på et tall e.l, som gjør den unik.
 
-For å redigere en sang er det bare å trykke på sangen i den orginale listen.
+For å redigere en sang er det bare å trykke på sangen i den originale listen.
  
 <img  width="50%" align="center" src="https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/innhold/slug.png">
 
