@@ -1,4 +1,4 @@
-For å kunne kjøre en utviklingsinstans av webapplikasjonen så trenger man: Git, Node.js og yarn.
+For å kunne kjøre en utviklingsinstans av webapplikasjonen så trenger man: `Git`, `Node.js` og `yarn`.
 
 ## Steg 1
 Klon prosjektet til ønsket lokasjon på PC'en med git
