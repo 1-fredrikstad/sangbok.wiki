@@ -3,24 +3,34 @@ For å kunne kjøre en utviklingsinstans av webapplikasjonen så trenger man: Gi
 ## Steg 1
 Klon prosjektet til ønsket lokasjon på PC'en med git
 
-`git clone git@github.com:1-fredrikstad/sangbok.git`
+```zsh
+git clone git@github.com:1-fredrikstad/sangbok.git
+```
 
 ## Steg 2
 Åpne to terminaler for å installere dependancies for frontend og cms. Deretter kjør disse kommandoene i hver sin terminal:
 
-`cd frontend && yarn`  
-`cd cms && yarn`
+```zsh
+cd frontend && yarn
+```
+
+```zsh
+cd cms && yarn
+```
 
 ## Steg 3
-Kjør kommandoen:
-`yarn dev`
-I begge terminalene
+Kjør kommandoen i begge terminalene:
+
+```zsh
+yarn dev
+```
 
 # Tester
-For å kjøre ende-til-ende testene. Bruk kommandoen,
-`yarn end:test`,
-i frontend-mappen.
+For å kjøre ende-til-ende testene. Bruk kommandoen i `frontend/`-mappen.
+```zsh
+yarn end:test
+```
 
-For å kjøre enhetstestene. Bruk kommandoen,
-`yarn unit:test`,
-i frontend-mappen.
+For å kjøre enhetstestene. Bruk kommandoen i `frontend/`-mappen.
+```zsh
+yarn unit:test```
