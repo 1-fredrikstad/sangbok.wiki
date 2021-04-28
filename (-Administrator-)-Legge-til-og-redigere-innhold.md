@@ -43,7 +43,7 @@ Man kan endre rekkefølgen på sangene ved å gå inn på feltet 'Order Document
 
 Her velger man da typen felt man ønsker å endre rekkefølge på, i dette tilfellet sanger. Da får man en liste over alle sangene som ligger i databasen. Da kan man dra sangene til den posisjonen man ønsker i frontenden, også tar Sanity av seg resten.
 
-> NB! Det kan ta litt tid fra den nye rekkefølgen propagerer fra backend og til frontend. Ved opprettelse av nye sanger og når man endrer på rekkefølgen på flere sanger kjapt etter hverandre, så kan rekkefølgen bli feil. Dette fikses enkelt ved å trykke på 'refresh'-ikonet, som vist på siste bildet. Hvis det da fantes feil i rekkefølgen, vil sangene da ende på korrekt posisjon.
+> NB! Det kan ta litt tid fra den nye rekkefølgen propagerer fra backend og til frontend. Ved opprettelse av nye sanger og når man endrer på rekkefølgen på flere sanger kjapt etter hverandre, så kan rekkefølgen bli feil. Dette fikses enkelt ved å trykke på 'refresh'-ikonet, som vist på siste bildet. Hvis det da fantes feil i rekkefølgen, vil sangene ende på korrekt posisjon.
 
 
 <img width="50%" align="center" src="https://github.com/1-fredrikstad/sangbok/blob/main/assets/wiki/innhold/refresh.png">
