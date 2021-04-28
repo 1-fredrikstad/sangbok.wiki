@@ -33,4 +33,5 @@ yarn end:test
 
 For å kjøre enhetstestene. Bruk kommandoen i `frontend/`-mappen.
 ```zsh
-yarn unit:test```
+yarn unit:test
+```
