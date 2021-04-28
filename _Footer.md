@@ -1,0 +1,1 @@
+Utviklet av studentene [Magnus](https://github.com/Lekesoldat/), [Carl](https://github.com/CarlOfHoly/), [Anh-Kha](https://github.com/Kharann/), [Kristoffer](https://github.com/KristofferNyvoll/), [Petter](https://github.com/Chaaarles/) og [Andreas](https://github.com/amunds1/) i emnet [IT2901](https://www.ntnu.no/studier/emner/IT2901) ved NTNU.
