@@ -1,1 +1,1 @@
-![bitmoji](https://sdk.bitmoji.com/render/panel/0d656257-fc44-4ef1-b9af-715a09b6afdf-cbc08238-ab4d-4b30-bbee-619cefc93217-v1.png?transparent=1&palette=1&width=246)
+![Logo](https://github.com/1-fredrikstad/sangbok/blob/main/frontend/public/images/logo.png)
